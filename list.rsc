@@ -1,4 +1,4 @@
-#Last update: Wed Dec 16 16:06:50 UTC 2026
+#Last update: Wed Dec 16 23:04:38 UTC 2026
 /ipv6 firewall address-list remove [/ipv6 firewall address-list find list=IRv6]
 /ipv6 firewall address-list
 :do { add address=2001:678:b0::/46 list=IRv6} on-error={}
@@ -580,7 +580,7 @@
 :do { add address=2a14:f680::/29 list=IRv6} on-error={}
 :do { add address=2a14:f780::/29 list=IRv6} on-error={}
 :do { add address=2a14:f880::/29 list=IRv6} on-error={}
-#Last update: Wed Dec 16 16:06:50 UTC 2026
+#Last update: Wed Dec 16 23:04:38 UTC 2026
 /ip firewall address-list remove [/ip firewall address-list find list=NoNAT]
 /ip firewall address-list
 :do { add address=5.160.0.0/16 list=NoNAT} on-error={}
@@ -2409,6 +2409,7 @@
 :do { add address=194.146.68.0/24 list=NoNAT} on-error={}
 :do { add address=194.146.69.0/24 list=NoNAT} on-error={}
 :do { add address=194.146.148.0/22 list=NoNAT} on-error={}
+:do { add address=194.147.42.0/24 list=NoNAT} on-error={}
 :do { add address=194.147.140.0/24 list=NoNAT} on-error={}
 :do { add address=194.147.142.0/24 list=NoNAT} on-error={}
 :do { add address=194.147.150.0/24 list=NoNAT} on-error={}
